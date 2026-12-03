@@ -3,7 +3,7 @@ import hashlib
 from datetime import datetime
 import customtkinter as ctk
 from tkinter import filedialog
-
+#lol
 # Intentar importar ReportLab para generación de PDFs profesionales
 try:
     from reportlab.lib.pagesizes import letter
